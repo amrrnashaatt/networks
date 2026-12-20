@@ -1,9 +1,9 @@
 # config.py - all settings in one place.
 # Change TEAM_NUMBER and WIFI_PASSWORD before uploading to the ESP32.
 
-TEAM_NUMBER = "NN"                    # <-- put your team number here, e.g. "07"
+TEAM_NUMBER = "00"                    # <-- put your team number here, e.g. "07"
 WIFI_SSID = "CN-Team" + TEAM_NUMBER   # network name required by the project
-WIFI_PASSWORD = "change-me-123"       # <-- WPA2 password, must be at least 8 characters
+WIFI_PASSWORD = "Qweasd#$2006"       # <-- WPA2 password, must be at least 8 characters
 
 HTTP_PORT = 80             # project requires TCP port 80
 CLIENT_TIMEOUT_S = 3       # a client that sends nothing for 3 s is dropped
